@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeonato futebol</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <h2>Buscar Time</h2>
+
+    <input type="text" class="entrada" placeholder="Digite o nome do time">
+    <button id="buscar" class="botao_busca">Buscar</button>
+
+    <div id="resultado"></div>
+
+    <h2>Top 8 Times</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Time</th>
+      <th>Vitórias</th>
+      <th>Empates</th>
+      <th>Derrotas</th>
+      <th>Pontos</th>
+      <th>Desempenho Percentual</th>
+    </tr>
+  </thead>
+
+  <tbody id="tabela_top8">
+  </tbody>
+</table>
+
+
+    <h2>Top 4 - Saldo de Gols</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Time</th>
+      <th>Gols Pró</th>
+      <th>Gols Contra</th>
+      <th>Saldo</th>
+      <th>Desempenho Percentual</th>
+    </tr>
+  </thead>
+
+  <tbody id="tabela_saldo">
+  </tbody>
+</table>
+
+
+<h2>Times ordenados por pontos</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Time</th>
+      <th>Vitórias</th>
+      <th>Empates</th>
+      <th>Derrotas</th>
+      <th>Pontos</th>
+      <th>Desempenho Percentual</th>
+    </tr>
+  </thead>
+
+  <tbody id="tabela_ordem">
+  </tbody>
+</table>
+
+
+    <script type="module" src="js/main.js"></script>
+</html>
